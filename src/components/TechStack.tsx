@@ -1,37 +1,48 @@
 import { motion } from "framer-motion";
 import { SKILL_GROUPS } from "../data/skills";
+import { SpotlightCard } from "./SpotlightCard";
 
 export function TechStack() {
   return (
-    <section id="skills" className="mx-auto max-w-6xl px-4 py-14 sm:px-6">
-      <h2 className="text-2xl font-bold text-white sm:text-3xl">
-        Tech <span className="text-orange-400">Stack</span>
-      </h2>
+    <section id="skills" className="mx-auto max-w-6xl px-4 py-20 sm:px-6">
+      <motion.div
+        initial={{ opacity: 0, y: 24 }}
+        whileInView={{ opacity: 1, y: 0 }}
+        viewport={{ once: true, amount: 0.25 }}
+        transition={{ duration: 0.55 }}
+      >
+        <span className="font-mono-code text-xs uppercase tracking-widest text-orange-400">
+          02 / Capabilities
+        </span>
+        <h2 className="mt-2 text-2xl font-bold tracking-tight text-white sm:text-4xl">
+          Tech Stack
+        </h2>
+      </motion.div>
 
-      <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+      <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
         {SKILL_GROUPS.map((group, idx) => (
           <motion.div
             key={group.category}
-            initial={{ opacity: 0, y: 18 }}
+            initial={{ opacity: 0, y: 24 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.2 }}
-            transition={{ duration: 0.35, delay: idx * 0.06 }}
-            whileHover={{ y: -3 }}
-            className="rounded-2xl border border-white/10 bg-[#0d1424]/70 p-5 transition-colors hover:border-orange-500/40"
+            transition={{ duration: 0.45, delay: idx * 0.08 }}
           >
-            <h3 className="text-xs font-bold uppercase tracking-wider text-orange-400">
-              {group.category}
-            </h3>
-            <div className="mt-3 flex flex-wrap gap-1.5">
-              {group.items.map((skill) => (
-                <span
-                  key={skill}
-                  className="rounded-md bg-white/5 px-2.5 py-1 text-xs font-medium text-slate-200 transition hover:bg-orange-500/20 hover:text-orange-300"
-                >
-                  {skill}
-                </span>
-              ))}
-            </div>
+            <SpotlightCard className="h-full p-5">
+              <h3 className="font-mono-code text-xs font-semibold uppercase tracking-wider text-orange-400">
+                {group.category}
+              </h3>
+              <div className="mt-4 flex flex-wrap gap-1.5">
+                {group.items.map((skill) => (
+                  <span
+                    key={skill}
+                    className="rounded-md border border-white/10 bg-white/[0.03] px-2.5 py-1 text-xs font-medium text-zinc-200 transition hover:border-orange-400/40 hover:text-orange-300"
+                  >
+                    {skill}
+                  </span>
+                ))}
+              </div>
+            </SpotlightCard>
           </motion.div>
         ))}
       </div>

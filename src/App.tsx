@@ -8,7 +8,7 @@ import { TechStack } from "./components/TechStack";
 
 export default function App() {
   return (
-    <div className="min-h-screen bg-[#090d16] text-slate-100">
+    <div className="min-h-screen bg-[#070709] text-zinc-100">
       <Navbar />
       <main>
         <Hero />
