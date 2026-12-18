@@ -21,7 +21,7 @@ export function SpotlightCard({ children, className = "", onClick }: SpotlightCa
       onMouseMove={handleMouseMove}
       onMouseEnter={() => setOpacity(1)}
       onMouseLeave={() => setOpacity(0)}
-      className={`relative overflow-hidden rounded-2xl border border-white/10 bg-zinc-950/80 transition-colors hover:border-white/20 ${className}`}
+      className={`relative overflow-hidden rounded-2xl border border-white/10 bg-zinc-950/65 backdrop-blur-md transition-colors hover:border-white/25 ${className}`}
     >
       {/* Cursor-tracking radial spotlight */}
       <div

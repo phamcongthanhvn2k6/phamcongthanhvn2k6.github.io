@@ -3,7 +3,7 @@ import { PROFILE } from "../data/profile";
 
 export function Footer() {
   return (
-    <footer id="contact" className="border-t border-white/10 bg-[#070709] py-12">
+    <footer id="contact" className="border-t border-white/10 bg-zinc-950/60 py-12 backdrop-blur-md">
       <div className="mx-auto flex max-w-6xl flex-col items-start justify-between gap-6 px-4 sm:flex-row sm:items-center sm:px-6">
         <div>
           <h2 className="text-lg font-bold text-white">Let&apos;s Work Together</h2>

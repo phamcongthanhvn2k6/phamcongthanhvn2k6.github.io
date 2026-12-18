@@ -9,7 +9,7 @@ export function Certificates() {
       <motion.div
         initial={{ opacity: 0, y: 24 }}
         whileInView={{ opacity: 1, y: 0 }}
-        viewport={{ once: true, amount: 0.25 }}
+        viewport={{ once: false, amount: 0.2 }}
         transition={{ duration: 0.55 }}
       >
         <span className="font-mono-code text-xs uppercase tracking-widest text-orange-400">
@@ -26,7 +26,7 @@ export function Certificates() {
             key={cert.id}
             initial={{ opacity: 0, y: 24 }}
             whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, amount: 0.2 }}
+            viewport={{ once: false, amount: 0.2 }}
             transition={{ duration: 0.45, delay: idx * 0.1 }}
           >
             <SpotlightCard className="flex h-full flex-col justify-between p-6">

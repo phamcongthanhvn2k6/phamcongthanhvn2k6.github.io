@@ -61,7 +61,7 @@ export function Projects() {
       <motion.div
         initial={{ opacity: 0, y: 24 }}
         whileInView={{ opacity: 1, y: 0 }}
-        viewport={{ once: true, amount: 0.25 }}
+        viewport={{ once: false, amount: 0.2 }}
         transition={{ duration: 0.55 }}
         className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end"
       >
@@ -110,7 +110,7 @@ export function Projects() {
                 key={project.id}
                 initial={{ opacity: 0, y: 28 }}
                 whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true, amount: 0.15 }}
+                viewport={{ once: false, amount: 0.15 }}
                 exit={{ opacity: 0, scale: 0.96 }}
                 transition={{ duration: 0.45, delay: index * 0.08 }}
                 whileHover={{ y: -4 }}

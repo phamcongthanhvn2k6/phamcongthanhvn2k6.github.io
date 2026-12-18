@@ -8,7 +8,7 @@ export function TechStack() {
       <motion.div
         initial={{ opacity: 0, y: 24 }}
         whileInView={{ opacity: 1, y: 0 }}
-        viewport={{ once: true, amount: 0.25 }}
+        viewport={{ once: false, amount: 0.2 }}
         transition={{ duration: 0.55 }}
       >
         <span className="font-mono-code text-xs uppercase tracking-widest text-orange-400">
@@ -25,7 +25,7 @@ export function TechStack() {
             key={group.category}
             initial={{ opacity: 0, y: 24 }}
             whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, amount: 0.2 }}
+            viewport={{ once: false, amount: 0.2 }}
             transition={{ duration: 0.45, delay: idx * 0.08 }}
           >
             <SpotlightCard className="h-full p-5">
