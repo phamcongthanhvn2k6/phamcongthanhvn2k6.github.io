@@ -1,8 +1,13 @@
 import { motion } from "framer-motion";
-import { ArrowDown, FileDown, Github, MapPin } from "lucide-react";
+import { ArrowRight, FileDown, Github, MapPin } from "lucide-react";
 import { PROFILE } from "../data/profile";
+import type { PageId } from "./Navbar";
 
-export function Hero() {
+interface HeroProps {
+  onNavigate?: (page: PageId) => void;
+}
+
+export function Hero({ onNavigate }: HeroProps) {
   return (
     <section className="relative flex min-h-[calc(100vh-64px)] flex-col items-center justify-center overflow-hidden px-4 py-14 text-center sm:px-6">
       <div className="relative z-10 mx-auto flex max-w-3xl flex-col items-center">
@@ -82,13 +87,14 @@ export function Hero() {
           transition={{ duration: 0.55, delay: 0.45 }}
           className="mt-8 flex flex-wrap items-center justify-center gap-3"
         >
-          <a
-            href="#projects"
-            className="inline-flex items-center gap-2 rounded-xl bg-white px-5 py-2.5 text-sm font-semibold text-zinc-950 shadow-lg transition hover:bg-orange-400"
+          <button
+            type="button"
+            onClick={() => onNavigate?.("projects")}
+            className="group inline-flex items-center gap-2 rounded-xl bg-white px-5 py-2.5 text-sm font-semibold text-zinc-950 shadow-lg transition hover:bg-orange-400"
           >
             <span>Explore Projects</span>
-            <ArrowDown className="h-4 w-4" />
-          </a>
+            <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
+          </button>
 
           <a
             href={PROFILE.cvPath}
@@ -111,20 +117,21 @@ export function Hero() {
         </motion.div>
       </div>
 
-      {/* Scroll indicator */}
-      <motion.a
-        href="#about"
+      {/* Quick page jump indicator */}
+      <motion.button
+        type="button"
+        onClick={() => onNavigate?.("about")}
         initial={{ opacity: 0 }}
         animate={{ opacity: 1, y: [0, 6, 0] }}
         transition={{
           opacity: { delay: 0.8, duration: 0.5 },
           y: { duration: 2, repeat: Infinity, ease: "easeInOut" },
         }}
-        className="relative z-10 mt-12 inline-flex flex-col items-center gap-1 text-[11px] font-medium tracking-widest text-zinc-400 uppercase hover:text-white"
+        className="relative z-10 mt-12 inline-flex flex-col items-center gap-1 text-[11px] font-medium tracking-widest text-zinc-400 uppercase hover:text-orange-400"
       >
-        <span>Scroll</span>
-        <ArrowDown className="h-3.5 w-3.5" />
-      </motion.a>
+        <span>About Me</span>
+        <ArrowRight className="h-3.5 w-3.5" />
+      </motion.button>
     </section>
   );
 }
