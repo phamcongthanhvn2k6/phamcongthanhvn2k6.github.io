@@ -16,6 +16,32 @@ export interface ProjectItem {
 
 export const PROJECTS: ProjectItem[] = [
   {
+    id: "traveleasy",
+    title: "TravelEasy — Intercity Bus Booking & Fleet Platform",
+    role: "Team Leader & Full-stack Architect",
+    category: "Full-stack",
+    featured: true,
+    summary:
+      "Production-grade Vexere-style bus ticketing & fleet operations platform (44 PostgreSQL tables) built with Spring Boot 3, Java 21, React, TypeScript, and Cloudflare Workers.",
+    highlights: [
+      "Led a 6-member engineering team as Architect; designed Domain-Driven Design (DDD) modules and 44-table Supabase PostgreSQL schema.",
+      "Built Spring Boot 3 REST APIs, real-time seat selection, PayOS VietQR payments, Leaflet route maps, and QR ticket scanning.",
+      "Configured Docker, Playwright E2E regression tests, Swagger OpenAPI 3.0, and Cloudflare Workers edge deployment.",
+    ],
+    techStack: [
+      "Spring Boot 3",
+      "Java 21",
+      "React 18",
+      "TypeScript",
+      "PostgreSQL",
+      "PayOS",
+      "Docker",
+      "Cloudflare",
+    ],
+    githubUrl: "https://github.com/phamcongthanhvn2k6/traveleasy-platform",
+    demoUrl: "https://travelessy-app.phamcongt56.workers.dev",
+  },
+  {
     id: "movie-booking",
     title: "Movie Ticket Booking & Cinema Management",
     role: "Full-stack Developer",

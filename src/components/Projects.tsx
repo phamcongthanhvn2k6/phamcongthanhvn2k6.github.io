@@ -8,7 +8,8 @@ const CATEGORIES: ProjectCategory[] = ["All", "Full-stack", "Frontend", "Backend
 
 function ProjectPreview({ project, indexLabel }: { project: ProjectItem; indexLabel: string }) {
   const accentMap: Record<string, string> = {
-    "movie-booking": "from-orange-500/20 via-amber-500/10 to-zinc-900",
+    traveleasy: "from-orange-500/25 via-rose-500/15 to-zinc-900",
+    "movie-booking": "from-amber-500/20 via-orange-500/10 to-zinc-900",
     "bach-hoa-xanh": "from-emerald-500/20 via-teal-500/10 to-zinc-900",
     "personal-finance": "from-sky-500/20 via-indigo-500/10 to-zinc-900",
     "meeting-room-java": "from-rose-500/20 via-orange-500/10 to-zinc-900",
