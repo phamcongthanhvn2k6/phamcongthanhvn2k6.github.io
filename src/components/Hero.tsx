@@ -5,7 +5,26 @@ import { PROFILE } from "../data/profile";
 export function Hero() {
   return (
     <section className="relative flex min-h-[calc(100vh-64px)] flex-col items-center justify-center overflow-hidden px-4 py-16 text-center sm:px-6">
-      {/* Subtle top editorial radial aura */}
+      {/* Animated blurred background image (Ken Burns slow-pan) */}
+      <motion.div
+        animate={{
+          scale: [1.06, 1.15, 1.06],
+          x: [0, -18, 12, 0],
+          y: [0, -10, 8, 0],
+        }}
+        transition={{ duration: 24, repeat: Infinity, ease: "easeInOut" }}
+        className="pointer-events-none absolute inset-0"
+      >
+        <img
+          src="/images/hero-bg.jpg"
+          alt=""
+          aria-hidden="true"
+          className="h-full w-full object-cover opacity-55 blur-[3px] saturate-125"
+        />
+      </motion.div>
+
+      {/* Editorial dark vignette & radial aura */}
+      <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-[#070709]/70 via-[#070709]/45 to-[#070709]" />
       <div className="pointer-events-none absolute top-0 left-1/2 h-[420px] w-[680px] -translate-x-1/2 rounded-full bg-gradient-to-b from-orange-500/15 via-amber-500/5 to-transparent blur-3xl" />
 
       <div className="relative z-10 mx-auto flex max-w-3xl flex-col items-center">

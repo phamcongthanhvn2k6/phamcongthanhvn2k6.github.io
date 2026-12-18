@@ -35,3 +35,4 @@ export function SpotlightCard({ children, className = "", onClick }: SpotlightCa
     </div>
   );
 }
+
