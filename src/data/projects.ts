@@ -88,6 +88,8 @@ export const PROJECTS: ProjectItem[] = [
     ],
     githubUrl:
       "https://github.com/phamcongthanhvn2k6/Project_Personal-finance-management-application",
+    demoUrl:
+      "https://phamcongthanhvn2k6.github.io/Project_Personal-finance-management-application/",
   },
   {
     id: "meeting-room-java",
